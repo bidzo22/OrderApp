@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Замовлення прийнято";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow-sm border-0 text-center">
+            <div class="card-body p-5">
+                <div class="display-4 mb-3">✅</div>
+                <h3 class="text-success mb-3">Замовлення прийнято в обробку!</h3>
+                <p class="mb-1">Дякуємо, <strong>@ViewBag.CustomerName</strong>.</p>
+                <p class="text-muted">Номер замовлення: <strong>@ViewBag.OrderId</strong></p>
+                <a asp-action="Index" class="btn btn-outline-primary mt-3">Нове замовлення</a>
+            </div>
+        </div>
+    </div>
+</div>
