@@ -7,4 +7,9 @@
 	<UseAppHost>false</UseAppHost>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="AWSSDK.Extensions.NETCore.Setup" Version="4.1.0.7" />
+    <PackageReference Include="AWSSDK.SQS" Version="4.1.0.6" />
+  </ItemGroup>
+
 </Project>
