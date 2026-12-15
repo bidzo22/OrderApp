@@ -87,4 +87,4 @@ dotnet lambda package -c Release -f net10.0 -o order-processor.zip
 
 ## Посилання
 
-- Опублікований застосунок: _буде додано_
+- Опублікований застосунок: https://orderapp-bidzo22-b7dzcahjd7cqh4ah.swedencentral-01.azurewebsites.net
